@@ -27,4 +27,5 @@ body {
 
 .hero-bg {
   background-image: url("/Green-Background.webp");
+  background-size: cover;
 }
